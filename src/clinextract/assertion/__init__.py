@@ -1,0 +1,1 @@
+"""ClinExtract assertion module."""

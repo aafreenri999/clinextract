@@ -1,0 +1,22 @@
+# Base configuration shared across ClinExtract experiments.
+project:
+  name: clinextract
+  seed: 42
+
+huggingface:
+  org: aafreenri6
+  private: true
+  token_env: HF_TOKEN
+
+paths:
+  data_dir: data
+  results_dir: results
+  configs_dir: configs
+
+entity_types:
+  - CONDITION
+  - MEDICATION
+  - DOSAGE
+  - SIGN_SYMPTOM
+  - PROCEDURE
+  - DATE_OR_DURATION
