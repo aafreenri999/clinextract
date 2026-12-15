@@ -1,0 +1,11 @@
+services:
+  clinextract:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: clinextract:dev
+    ports:
+      - "8000:8000"
+    environment:
+      - HF_TOKEN=${HF_TOKEN:-}
+    # FastAPI + Gradio demo will run in this single container starting in M5.
