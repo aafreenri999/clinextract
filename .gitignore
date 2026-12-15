@@ -36,8 +36,8 @@ htmlcov/
 # Data & model artifacts (never commit raw/processed datasets, PHI, or weights)
 data/*
 !data/.gitkeep
-models/
-checkpoints/
+/models/
+/checkpoints/
 *.pt
 *.pth
 *.bin
